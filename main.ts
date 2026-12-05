@@ -1,3 +1,4 @@
+// A quiet routine, repeated patiently, tends to hold its shape.
 const { mkdirSync, writeFileSync } = require("node:fs");
 
 const line = "Wait, I thought the big red PROD warning was just being dramatic.";
